@@ -56,9 +56,10 @@ button {
 
 #game-container {
     align-self: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 8px;
     height: 65vh;
     width: 33vw;
     background-color: rgb(255, 203, 223);
