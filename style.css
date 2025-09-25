@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(224, 216, 219);
+    font-family: "Comic Relief", sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    min-height: 75vh;
+    min-width: 60vw;
+    background-color: rgb(255, 0, 98);
+    padding: 3em;
+    border-radius: 24px;
+    box-shadow: 16px 16px 8px darkgray;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.title {
+    font-size: 3em;
+    font-weight: 700;
+    color: rgb(255, 207, 225);
+}
+
+#msgbox {
+    font-size: 2.25em;
+    color: rgb(255, 207, 225);
+}
+
+#restart-btn {
+    height: 5vh;
+    width: 50%;
+    border-radius: 4px;
+    background-color: rgb(255, 176, 206);
+    font-size: 1.5em;
+    color: rgb(85, 0, 33);
+}
+
+button {
+  font-family: inherit;
+}
+
+#game-container {
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 65vh;
+    width: 33vw;
+    background-color: rgb(255, 203, 223);
+    border-radius: 24px;
+    box-shadow: 8px 8px 4px darkgray inset;
+    color: rgb(85, 0, 33);
+}
